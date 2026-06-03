@@ -33,8 +33,10 @@ Product-specific publication notes stay in each repository. This repository hold
 - `docs/roadmap.md` — portfolio direction
 - `docs/todo/current.md` — cross-project active work
 - `docs/positioning-matrix.md` — how the three weapons differ and which to push when
+- `docs/schedules/2026-publication-schedule.md` — publication timeline (JP + EN lanes)
 - `docs/channel-playbook.md` — Zenn / Qiita / DEV / Reddit / HN rules
 - `docs/decisions/` — decision records (context, decision, alternatives)
+- `docs/products/` — NeNe Family LP copy ([EN](docs/products/nene-family-suite-copy.md), [JA](docs/products/nene-family-suite-copy.ja.md)); per-product strategy (`nene-clear.md`, etc.)
 - `docs/experiments/` — channel experiments with hypotheses and metrics
 - `AGENTS.md` — AI agent entry point
 
