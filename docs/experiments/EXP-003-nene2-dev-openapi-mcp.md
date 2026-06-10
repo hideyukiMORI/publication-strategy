@@ -7,8 +7,9 @@
 | **ID** | EXP-003 |
 | **Product** | NENE2 |
 | **Channel** | DEV Community |
-| **Publish target** | 2026-06-03 Tue 14:00 UTC |
+| **Publish target** | ~~2026-06-03~~ **deferred → 2026-07-08** ([Decision 0007](../decisions/0007-publication-lane-by-product-domain.md)) |
 | **Published** | — |
+| **Status** | **Deferred** — after EXP-011 (Invoice JA) and EXP-012 (Records DEV) |
 | **Public URL** | TBD |
 | **Review date** | 2026-07-01 (4 weeks after publish) |
 | **Strategy Issue** | publication-strategy #21 |

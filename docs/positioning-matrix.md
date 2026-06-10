@@ -1,12 +1,23 @@
 # Positioning Matrix
 
-Last updated: 2026-05-22
+Last updated: 2026-06-11 (Amendment — [Decision 0007](decisions/0007-publication-lane-by-product-domain.md))
 
 ## Portfolio Goal
 
 Increase **GitHub recognition** for the maintainer's OSS portfolio. Products are weapons toward that goal; priority may shift if one shows clearly stronger traction.
 
-## Weapons
+## Weapon tiers (2026-06-11)
+
+The portfolio is no longer three runtimes only. Publication priority follows **domain** and **readiness**.
+
+| Tier | Role | Examples | Primary channels |
+| --- | --- | --- | --- |
+| **1 — Japan products (shipped)** | Domestic SMB proof; compliance/audit hooks | **nene-invoice** (next), nene-vault, nene-clear, nene-profile | Zenn, Qiita |
+| **2 — Global platform products** | Tangible demos for international devs | nene-records, nene-corpus, nene-concierge | DEV |
+| **3 — Runtimes** | Framework design proof after product hook | NENE2, nene2-python, NeNe | DEV (EN); Zenn/Qiita (NeNe story) |
+| **4 — Ecosystem packages** | Discovery via profile README | nene2-js, nene2-node, nene-mcp | No standalone article queue |
+
+## Runtime comparison (unchanged reference)
 
 | | NeNe | NENE2 | nene2-python |
 |---|---|---|---|
@@ -14,23 +25,35 @@ Increase **GitHub recognition** for the maintainer's OSS portfolio. Products are
 | **Best audience** | Developers comfortable with old URL-segment MVC | Teams shipping JSON APIs with OpenAPI/MCP | Python backend developers |
 | **GitHub hook** | Renovation story, demo at nene-php.com | Packagist, OpenAPI, howto library, field trials | Strict typing, MCP, large FT coverage |
 | **Install path** | `git clone` (small-service base) | `git clone` or `composer require` | `pip` / `uv add` |
-| **Current release** | v0.2.0 | v1.x | v1.8.x |
-| **Publication state** | Zenn article done (#177); Qiita pending (#178) | No dedicated article plan in this repo yet | No dedicated article plan in this repo yet |
+| **Current release** | v0.3.0 | v1.5.x | v1.8.x |
+| **Publication state** | Zenn + Qiita done (EXP-001/002) | DEV deferred (EXP-003) | DEV deferred (was EXP-005) |
 
-## Hypothesis (2026-05-22)
+## Japan-domain products (publication)
 
-Primary weapon for GitHub traffic in the near term: **NENE2** — broader entry points (Packagist, MCP, howto, external field trials).
+| Product | One-line | Best channel | Notes |
+| --- | --- | --- | --- |
+| **nene-invoice** | Self-hosted quote/invoice + 適格請求書 | **Qiita/Zenn next (EXP-011)** | ja/en UI for in-Japan operators only; LP ready |
+| nene-vault | Received-document archive (電子帳簿保存法) | Zenn/Qiita after Invoice | CPA sign-off |
+| nene-clear | Reconciliation & dunning | Zenn/Qiita | Consumes Invoice API |
+| nene-profile | Bank CSV normalization | Zenn/Qiita | Upstream to Clear |
 
-Secondary: **NeNe** — strong narrative (Zenn), narrower audience.
+**Do not** lead DEV with these products (Decision 0007).
 
-Tertiary for now: **nene2-python** — differentiate when targeting Python communities explicitly.
+## Hypothesis (revised 2026-06-11)
 
-**Review date:** 2026-08-22 (revisit after Qiita + first metrics from NeNe Zenn).
+**Domestic lane:** **nene-invoice** is the next weapon — more complete than Vault, LP assets exist, pinned on profile.
+
+**International lane:** **nene-records** or **NENE2** (with product proof), not weekly sibling port articles.
+
+**NeNe** remains narrative entry for Japan PHP developers; additional NeNe articles are deprioritized until EXP-002 review (2026-06-24).
+
+**Review date:** 2026-08-22 (revisit after EXP-011 + first global DEV post).
 
 ## Do Not Mix (initial rule)
 
 - One article = one product story until baseline metrics exist.
-- Cross-links in profile README and article footers are OK; combined "three frameworks" launch posts are not.
+- Cross-links in profile README and article footers are OK; combined "family launch" posts are not.
+- English UI locale on a Japan-domain product does not justify a DEV article.
 
 ## Success Signals (GitHub-focused)
 
