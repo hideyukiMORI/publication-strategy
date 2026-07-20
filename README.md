@@ -12,7 +12,11 @@ Cross-project publication and GitHub recognition strategy for the OSS portfolio 
 |---|---|
 | [NeNe](https://github.com/hideyukiMORI/NeNe) | Renovated legacy-style PHP framework — story-driven entry |
 | [NENE2](https://github.com/hideyukiMORI/NENE2) | Modern PHP 8.4 API-first framework — technical entry |
+| [nene-invoice](https://github.com/hideyukiMORI/nene-invoice) | Japan SMB quote/invoice — **next domestic article (EXP-011)** |
+| [nene-records](https://github.com/hideyukiMORI/nene-records) | Headless CMS — next global DEV candidate (EXP-012) |
 | [nene2-python](https://github.com/hideyukiMORI/nene2-python) | Python reference implementation of NENE2 design philosophy |
+
+Publication lanes by product domain: [Decision 0007](docs/decisions/0007-publication-lane-by-product-domain.md).
 
 Product-specific publication notes stay in each repository. This repository holds **cross-project strategy, experiments, metrics, and decision history**.
 
